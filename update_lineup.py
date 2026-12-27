@@ -20,10 +20,12 @@ import re
 import shutil
 import subprocess
 import sys
+import threading
 import time
 import urllib.error
 import urllib.parse
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 SCHEMA = 1
@@ -42,6 +44,7 @@ SEARCH_OVERLAP_DAYS = 3  # look back a little so late-indexed uploads aren't mis
 STRIKES_TO_DROP = 3      # failed checks, on different days, before a show is removed
 TRIES_FOR_NEW = 3        # days to give a new upload that has no playable video yet
 MAX_SHRINK = 0.10        # refuse to publish if more than this share would vanish
+CHECKS_AT_ONCE = 4       # archive.org's own advice for automated tools
 OUTAGE_LIMIT = 8         # failures in a row that mean archive.org itself is down
 
 
@@ -82,14 +85,18 @@ class Archive:
     def __init__(self, base, delay):
         self.base = base.rstrip("/")
         self.delay = delay
-        self.last_request = 0.0
+        self.next_request = 0.0
+        self.lock = threading.Lock()
         self.failures = 0
 
     def _open(self, url, headers=None, attempts=4):
         """GET with a pause between requests. HTTP 4xx is raised as HTTPError."""
         request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, **(headers or {})})
         for attempt in range(attempts):
-            time.sleep(max(0.0, self.last_request + self.delay - time.monotonic()))
+            with self.lock:  # requests start at least `delay` apart, however many checks are running
+                start = max(time.monotonic(), self.next_request)
+                self.next_request = start + self.delay
+            time.sleep(max(0.0, start - time.monotonic()))
             wait = self.delay * 5 * 2 ** attempt
             try:
                 response = urllib.request.urlopen(request, timeout=45)
@@ -105,8 +112,6 @@ class Archive:
                 problem = f"HTTP {error.code}"
             except OSError as error:
                 problem = str(error)
-            finally:
-                self.last_request = time.monotonic()
             if attempt + 1 < attempts:
                 time.sleep(wait)
         self.failures += 1
@@ -238,7 +243,7 @@ def loudest(url, length):
                    "-rw_timeout", "45000000", "-ss", f"{start:.1f}", "-i", url, "-t", "15",
                    "-map", "0:a:0?", "-map", "0:V:0?", "-af", "volumedetect", "-f", "null", "-"]
         try:
-            result = subprocess.run(command, capture_output=True, text=True, errors="replace", timeout=180)
+            result = subprocess.run(command, capture_output=True, text=True, errors="replace", timeout=90)
         except subprocess.TimeoutExpired as error:
             raise Transient("sound check timed out") from error
         if result.returncode != 0:
@@ -388,43 +393,53 @@ class Run:
         today = self.today.isoformat()
         waiting = {key: [i for i in queue if i.get("tried") != today] for key, queue in queues.items()}
         waiting = {key: queue for key, queue in waiting.items() if queue}
-        while waiting and checks < self.args.max_checks and not self.out_of_time():
-            for key in list(waiting):
-                if checks >= self.args.max_checks or self.out_of_time():
-                    break
-                item = waiting[key].pop(0)
-                if not waiting[key]:
-                    del waiting[key]
-                channel, show = self.shows[key]
-                if len(self.items[key]) + len(self.pending.get(key, [])) >= MAX_ITEMS:
-                    queues[key].remove(item)
-                    continue
-                checks += 1
-                name = item["i"]
-                try:
-                    files, reason = inspect(self.archive, name, show)
-                except Transient as error:
-                    log(f"{name}: {error}; trying again next run")
-                    continue
-                queues[key].remove(item)
-                if reason:
-                    # A fresh upload may still be converting on archive.org, so look again on later days.
-                    tries = item.get("tries", 0) + 1
-                    if reason not in FINAL and tries < TRIES_FOR_NEW:
-                        queues[key].append({**item, "tries": tries, "tried": today})
-                    else:
-                        self.state["rejected"][f"{key} {name}"] = reason
-                    log(f"{name}: skipped, {reason}")
-                    continue
-                entry = {field: item[field] for field in ("i", "t", "s") if field in item}
-                entry["f"] = files
-                self.state["checked"][name] = today
-                if channel.get("review") and name not in self.approved:
-                    self.pending.setdefault(key, []).append(entry)
-                    log(f"{name}: good, waiting for approval on {key}")
-                else:
-                    self.items[key].append(entry)
-                    log(f"{name}: added to {key}")
+        with ThreadPoolExecutor(CHECKS_AT_ONCE) as pool:
+            while waiting and checks < self.args.max_checks and not self.out_of_time():
+                batch = []
+                for key in list(waiting)[:min(CHECKS_AT_ONCE, self.args.max_checks - checks)]:
+                    item = waiting[key].pop(0)
+                    rest = waiting.pop(key)
+                    if rest:
+                        waiting[key] = rest  # to the back of the line
+                    if len(self.items[key]) + len(self.pending.get(key, [])) >= MAX_ITEMS:
+                        queues[key].remove(item)
+                        continue
+                    batch.append((key, item, pool.submit(inspect, self.archive, item["i"], self.shows[key][1])))
+                checks += len(batch)
+                outage = None
+                for key, item, check in batch:
+                    try:
+                        self.settle(key, item, *check.result())
+                    except Transient as error:
+                        item["tried"] = today
+                        log(f"{item['i']}: {error}; trying again another day")
+                    except Outage as error:
+                        outage = error
+                if outage:
+                    raise outage
+
+    def settle(self, key, item, files, reason):
+        """File one checked upload under the lineup, the approval list or the rejects."""
+        name, today = item["i"], self.today.isoformat()
+        self.state["queue"][key].remove(item)
+        if reason:
+            # A fresh upload may still be converting on archive.org, so look again on later days.
+            tries = item.get("tries", 0) + 1
+            if reason not in FINAL and tries < TRIES_FOR_NEW:
+                self.state["queue"][key].append({**item, "tries": tries, "tried": today})
+            else:
+                self.state["rejected"][f"{key} {name}"] = reason
+            log(f"{name}: skipped, {reason}")
+            return
+        entry = {field: item[field] for field in ("i", "t", "s") if field in item}
+        entry["f"] = files
+        self.state["checked"][name] = today
+        if self.shows[key][0].get("review") and name not in self.approved:
+            self.pending.setdefault(key, []).append(entry)
+            log(f"{name}: good, waiting for approval on {key}")
+        else:
+            self.items[key].append(entry)
+            log(f"{name}: added to {key}")
 
     def alive(self, name, key, item):
         """One surviving episode is enough; the app itself skips a missing file."""
