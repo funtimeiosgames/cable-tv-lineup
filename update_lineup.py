@@ -146,6 +146,8 @@ class Archive:
     def files(self, identifier, audio=False):
         """Playable files of an upload, or [] if it is gone, restricted or has none."""
         meta = self._json(f"{self.base}/metadata/{identifier}")
+        if not meta.get("files") and not meta.get("is_dark") and (meta.get("servers_unavailable") or meta.get("error")):
+            raise Transient("archive.org can't reach this upload right now")
         info = meta.get("metadata") or {}
         collections = info.get("collection") or []
         if isinstance(collections, str):
@@ -424,6 +426,12 @@ class Run:
                     self.items[key].append(entry)
                     log(f"{name}: added to {key}")
 
+    def alive(self, name, key, item):
+        """One surviving episode is enough; the app itself skips a missing file."""
+        available = {f[0] for f in self.archive.files(name, self.shows[key][1].get("audio", False))}
+        kept = [f[0] for f in item["f"] if f[0] in available]
+        return bool(kept) and self.archive.serves(name, kept[0])
+
     def recheck_old(self):
         """Look again at the uploads checked longest ago, and drop the dead ones."""
         checked, strikes = self.state["checked"], self.state["strikes"]
@@ -442,12 +450,12 @@ class Run:
         for name in due[:self.args.max_rechecks]:
             if self.out_of_time():
                 break
-            key, item = places[name][0]
             try:
-                available = {f[0] for f in self.archive.files(name, self.shows[key][1].get("audio", False))}
-                # One surviving episode keeps the upload; the app itself skips a missing file.
-                kept = [f[0] for f in item["f"] if f[0] in available]
-                dead = not kept or not self.archive.serves(name, kept[0])
+                dead = not self.alive(name, *places[name][0])
+                if dead:
+                    # archive.org sometimes gives an incomplete answer, so ask twice.
+                    time.sleep(self.archive.delay * 20)
+                    dead = not self.alive(name, *places[name][0])
             except Transient:
                 continue
             checked[name] = today

@@ -49,6 +49,9 @@ class FakeArchive(http.server.BaseHTTPRequestHandler):
         parts = urllib.parse.unquote(url.path).split("/", 3)
         upload = self.uploads.get(parts[2])
         if parts[1] == "metadata":
+            if upload and upload.get("blips"):
+                upload["blips"] -= 1
+                return self.reply(200, b"{}")
             if not upload or upload.get("gone"):
                 return self.reply(200, b"{}")
             return self.reply(200, json.dumps({
@@ -207,6 +210,11 @@ class UpdaterTest(unittest.TestCase):
         hook.unlink()
         self.update(3)
         self.assertEqual(self.listed("food"), ["chef-good", "chef-later"])
+
+    def test_one_bad_answer_is_not_a_strike(self):
+        self.update(1)
+        FakeArchive.uploads["chef-good"]["blips"] = 1
+        self.assertNotIn("gone", self.update(2))
 
     def test_lost_memory_keeps_the_lineup(self):
         self.update(1)
