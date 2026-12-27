@@ -25,7 +25,7 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import FIRST_COMPLETED, ThreadPoolExecutor, wait
 from pathlib import Path
 
 SCHEMA = 1
@@ -393,21 +393,29 @@ class Run:
         today = self.today.isoformat()
         waiting = {key: [i for i in queue if i.get("tried") != today] for key, queue in queues.items()}
         waiting = {key: queue for key, queue in waiting.items() if queue}
+        running, outage = {}, None
         with ThreadPoolExecutor(CHECKS_AT_ONCE) as pool:
-            while waiting and checks < self.args.max_checks and not self.out_of_time():
-                batch = []
-                for key in list(waiting)[:min(CHECKS_AT_ONCE, self.args.max_checks - checks)]:
-                    item = waiting[key].pop(0)
-                    rest = waiting.pop(key)
+            while True:
+                busy = {key for key, _ in running.values()}
+                for key in [k for k in waiting if k not in busy]:
+                    if outage or len(running) >= CHECKS_AT_ONCE or checks >= self.args.max_checks or self.out_of_time():
+                        break
+                    item, *rest = waiting.pop(key)
                     if rest:
                         waiting[key] = rest  # to the back of the line
                     if len(self.items[key]) + len(self.pending.get(key, [])) >= MAX_ITEMS:
                         queues[key].remove(item)
                         continue
-                    batch.append((key, item, pool.submit(inspect, self.archive, item["i"], self.shows[key][1])))
-                checks += len(batch)
-                outage = None
-                for key, item, check in batch:
+                    checks += 1
+                    running[pool.submit(inspect, self.archive, item["i"], self.shows[key][1])] = key, item
+                if not running:
+                    if outage:
+                        raise outage
+                    if not waiting or checks >= self.args.max_checks or self.out_of_time():
+                        return
+                    continue
+                for check in wait(running, return_when=FIRST_COMPLETED).done:
+                    key, item = running.pop(check)
                     try:
                         self.settle(key, item, *check.result())
                     except Transient as error:
@@ -415,8 +423,6 @@ class Run:
                         log(f"{item['i']}: {error}; trying again another day")
                     except Outage as error:
                         outage = error
-                if outage:
-                    raise outage
 
     def settle(self, key, item, files, reason):
         """File one checked upload under the lineup, the approval list or the rejects."""
