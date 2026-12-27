@@ -5,7 +5,8 @@ seconds of each to weed out silent or broken ones, and pushes updated lists to
 GitHub. The app reads them from there, so new shows don't need a new build.
 
 Status: the lists are a copy of what is already in the app. The nightly run isn't
-installed yet, and the app needs one build that reads `manifest.json`.
+installed on a server yet, so for now Claude runs the script weekly with `run_part.sh`.
+The app needs one build that reads `manifest.json`.
 
 ## Files in the repo
 

@@ -496,12 +496,15 @@ class Run:
         version = hashlib.sha256(json.dumps(entries, sort_keys=True).encode()).hexdigest()[:16]
         write_json(self.repo / "manifest.json", {"schema": SCHEMA, "version": version, "channels": entries})
         write_json(self.repo / "pending.json", self.pending)
+        today = self.today.isoformat()
         summary = {
             "finished": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
             "added": len(added), "removed": len(removed), "total": len(after),
             "awaitingApproval": sum(map(len, self.pending.values())),
             "stillToCheck": sum(map(len, self.state["queue"].values())),
             "failedSearches": self.search_errors,
+            "leftToday": sum(self.state["searches"].get(k, {}).get("date") != today for k in self.shows)
+            + sum(i.get("tried") != today for q in self.state["queue"].values() for i in q),
         }
         write_json(self.repo / "status.json", summary)
         return summary
