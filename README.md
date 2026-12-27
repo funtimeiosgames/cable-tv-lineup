@@ -4,9 +4,11 @@ Every night this searches archive.org for new uploads of each show, plays a few
 seconds of each to weed out silent or broken ones, and pushes updated lists to
 GitHub. The app reads them from there, so new shows don't need a new build.
 
-Status: the lists are a copy of what is already in the app. The nightly run isn't
-installed on a server yet, so for now Claude runs the script weekly with `run_part.sh`.
-The app needs one build that reads `manifest.json`.
+Status: live. The app reads these lists from build 12 on, so whatever is pushed here
+shows up on phones after the next 4 AM reset. Keep the layout of `manifest.json` and
+`channels/*.json` as it is, or change the app first. A new channel still needs a build.
+The nightly run isn't installed on a server yet, so Claude runs the script weekly with
+`run_part.sh`.
 
 ## Files in the repo
 
