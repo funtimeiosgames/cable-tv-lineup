@@ -218,10 +218,11 @@ class UpdaterTest(unittest.TestCase):
 
     def test_short_parts_add_up_to_a_full_run(self):
         self.update(1, "--max-searches", "2", "--max-checks", "1")
-        self.assertGreater(json.loads((self.repo / "status.json").read_text())["leftToday"], 0)
+        self.assertEqual(json.loads((self.repo / "status.json").read_text())["searchesLeft"], 1)
         for _ in range(12):
             self.update(1, "--max-searches", "1", "--max-checks", "1")
-        self.assertEqual(json.loads((self.repo / "status.json").read_text())["leftToday"], 0)
+        status = json.loads((self.repo / "status.json").read_text())
+        self.assertEqual((status["searchesLeft"], status["checksLeft"]), (0, 0))
         self.assertEqual(self.listed("food"), ["chef-good"])
         self.assertEqual(self.listed("old"), ["mime-silent"])
 

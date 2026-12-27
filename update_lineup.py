@@ -503,8 +503,8 @@ class Run:
             "awaitingApproval": sum(map(len, self.pending.values())),
             "stillToCheck": sum(map(len, self.state["queue"].values())),
             "failedSearches": self.search_errors,
-            "leftToday": sum(self.state["searches"].get(k, {}).get("date") != today for k in self.shows)
-            + sum(i.get("tried") != today for q in self.state["queue"].values() for i in q),
+            "searchesLeft": sum(self.state["searches"].get(k, {}).get("date") != today for k in self.shows),
+            "checksLeft": sum(i.get("tried") != today for q in self.state["queue"].values() for i in q),
         }
         write_json(self.repo / "status.json", summary)
         return summary
