@@ -11,9 +11,9 @@
    "sha256": "0717409bd0162e28ab0917cbb846eb891d1af8f4535fa763ba1c6bc1dd8f4629"
   },
   "comedy": {
-   "bytes": 138852,
+   "bytes": 138688,
    "path": "channels/comedy.json",
-   "sha256": "0d9e9b8910cc304a84a520d084c772e9b6ff2022a648b7fcbc7615a331ed0cc6"
+   "sha256": "69ea2d4f5512aebc54c3915876636cac608bdbc152c69f24864e2b068b805797"
   },
   "food": {
    "bytes": 83929,
@@ -151,9 +151,9 @@
    "sha256": "7910abc7e7670243d86b4877f4893008c98e31e28bd555d7d9f4a2fc42fb514e"
   },
   "x-bump": {
-   "bytes": 31349,
+   "bytes": 31220,
    "path": "channels/x-bump.json",
-   "sha256": "af2f4b2c82a961f92be1a6abfc48c00978c56e79f39874740c387e02580620f9"
+   "sha256": "18b3874c6970daceeef82a781f303f86448c25447f93d3738795f3dcb9db81bf"
   },
   "x-ccc": {
    "bytes": 37074,
@@ -166,9 +166,9 @@
    "sha256": "547eb46d67b48d6490588b7483aeb6bb96308cdac2b36b14063396eeb408a36b"
   },
   "x-cmt": {
-   "bytes": 70113,
+   "bytes": 69842,
    "path": "channels/x-cmt.json",
-   "sha256": "0f19783debb87e9478b0fe0e6a6d6b428ac5b36b7c835c536c3aae061b4b355b"
+   "sha256": "b6bf2b70bab49648511ddcfededc27f3555c2ff6f55b40da6dad4586287dbcd8"
   },
   "x-coastcam": {
    "bytes": 13914,
@@ -176,9 +176,9 @@
    "sha256": "031bf67be5af52169eaf80d3c4bfb323a0faa3886600266c7343598ea44f61c2"
   },
   "x-coastfail": {
-   "bytes": 49237,
+   "bytes": 47888,
    "path": "channels/x-coastfail.json",
-   "sha256": "385e76a7751c4c28897e36d69cf8b06282758eb41d4c0dc76f7a1e88c5066683"
+   "sha256": "0cf74b8f6d32cffe4d25f3f0d344d57f944d74b4654787b86f7048576aa4c14b"
   },
   "x-conan": {
    "bytes": 26985,
@@ -226,9 +226,9 @@
    "sha256": "969fc79fad611bf6ec586674a53f39e18135e45b064635cd4e8a04b6fb4ccd2e"
   },
   "x-fght": {
-   "bytes": 53665,
+   "bytes": 53419,
    "path": "channels/x-fght.json",
-   "sha256": "b5c1df5fb32880ef606218ced7a7f7f4ca7bede1574a0f92028ecb9de1001ef5"
+   "sha256": "4165d75fb225650461a91ed1f291abbf53fb6fbd279647f284eb76a875581122"
   },
   "x-fit": {
    "bytes": 39077,
@@ -261,9 +261,9 @@
    "sha256": "a8308b684dfc4be9dc665d74d2a9bc42f76e010d1d4291817d77fef3a23bb38e"
   },
   "x-holi": {
-   "bytes": 45505,
+   "bytes": 44064,
    "path": "channels/x-holi.json",
-   "sha256": "682a5ef7a8ee4d7566390014e7b3ccf34376ea7913dd69b46ebe8c2d86bc3e44"
+   "sha256": "fab6da8abe276ef77129669a38bf9f4cc43faaed97d8202ac3ae3fe293287537"
   },
   "x-home": {
    "bytes": 47509,
@@ -506,9 +506,9 @@
    "sha256": "7c6927eef520953dc0f3c3255b75625f967f9f4d27461fb9b1fc8263edd916db"
   },
   "x-prem": {
-   "bytes": 34176,
+   "bytes": 33862,
    "path": "channels/x-prem.json",
-   "sha256": "085ff970c02f83601bcaf13b79c4eba3036da7e7975498aa757a2890d875e0f0"
+   "sha256": "b00b15dc52d26b85966640b07b5f9db3d7edd3e672536edd3214774f3292dc74"
   },
   "x-prim": {
    "bytes": 109626,
@@ -691,9 +691,9 @@
    "sha256": "f39e4a261db3b11c931826c5297d7da4e1c909cf8a34144459d5b4dc185c6554"
   },
   "x-wee": {
-   "bytes": 29872,
+   "bytes": 29692,
    "path": "channels/x-wee.json",
-   "sha256": "92c424f418d93c0b086a73bde8e86a00755e56d3375f2cfeaacfee8b946fe7e4"
+   "sha256": "e2b9b67dd888dd32fc0e325786d947a131398330ecc19cc8ebfb19a9c0725d60"
   },
   "x-weird": {
    "bytes": 11905,
@@ -742,5 +742,5 @@
   }
  },
  "schema": 1,
- "version": "5483f6589384d517"
+ "version": "cdd9fad3824fd0c1"
 }
