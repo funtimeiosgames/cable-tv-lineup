@@ -6,39 +6,39 @@
    "sha256": "4d3f0d28f5d7af2f3a48cbe5be29417d873ae10788c03b55dc73b9c35d21bbe6"
   },
   "ads": {
-   "bytes": 81072,
+   "bytes": 81223,
    "path": "channels/ads.json",
-   "sha256": "91b925c269a940ef255b066b0e4fbc84041adc6831b7a3d495b827046c9d6f79"
+   "sha256": "06de41d8d34d9e8ed79f7383783dc38c46cc41daa9ea5b88e62d64fa95a5fe91"
   },
   "comedy": {
-   "bytes": 134650,
+   "bytes": 135077,
    "path": "channels/comedy.json",
-   "sha256": "d9370bcbaf47939b3963acc2691e7207052c96c9194adda61a4e744519269a6b"
+   "sha256": "417f1a65485bb5e4f001a934ebfb8cd8db0c27ef122bb60df84dbdc030e2e923"
   },
   "food": {
-   "bytes": 83639,
+   "bytes": 83929,
    "path": "channels/food.json",
-   "sha256": "a98cd8622c43f2d1df45dd31192dc02766f29559a9b80298de7c7160bfa90d05"
+   "sha256": "43d59168bc7873592a1c610e158dcf2c200bc230859240246a0d676b1411bffa"
   },
   "game": {
-   "bytes": 173985,
+   "bytes": 177964,
    "path": "channels/game.json",
-   "sha256": "732cb07814faa3c0227dfebd2c763da4b62bf24f25f2a368a246480412365e5b"
+   "sha256": "1b6ce12fb5e7dfa1af9360e44dd65f71171e58d72814d8440baa1750fe732fc5"
   },
   "info": {
-   "bytes": 40681,
+   "bytes": 40909,
    "path": "channels/info.json",
-   "sha256": "e8269187768efcb3ca86118eec1be740e11c9390accf08c7278376b591269a00"
+   "sha256": "d8f3d9db8699d971dc946f1c1539f0c6fdac0b67b941669c052de40b3db0b3dc"
   },
   "mtv": {
-   "bytes": 49647,
+   "bytes": 50139,
    "path": "channels/mtv.json",
-   "sha256": "aed6d14b810f8cff87dd439d98074f687baa4a03b91025f1c36048ebf476eb98"
+   "sha256": "48eec6b0a5d1a07215d4f54ad19bf083d0df05489854fa1618ec5bec1a098478"
   },
   "natr": {
-   "bytes": 112554,
+   "bytes": 113124,
    "path": "channels/natr.json",
-   "sha256": "1c3b17856b9e356f239d2d6a2ef2d35cc0757b4dde6685a618af66c0b7cbed85"
+   "sha256": "222c16e0ecda96acb0d9de139e5be253f8b2a23307c2bb185d496ddc4e8d0604"
   },
   "nick": {
    "bytes": 136257,
@@ -51,9 +51,9 @@
    "sha256": "af00d12f56e180958024dd624ef22955667c99da6a1ddeca15234ca176cd2c50"
   },
   "paint": {
-   "bytes": 20863,
+   "bytes": 21180,
    "path": "channels/paint.json",
-   "sha256": "4aa2d27e18b844e2c78cfce1fb2361ac73f1b1a830e9f5a4c3ad19b64dc78332"
+   "sha256": "3854c213de347a365ee279ee96cd440bf34e2f60079f110734ec1862f021aa62"
   },
   "pbs": {
    "bytes": 280151,
@@ -66,24 +66,24 @@
    "sha256": "daa964b5d9322b5e1af7c9a06eaab4972bf3d026e3a468fb4414020ac75712da"
   },
   "scifi": {
-   "bytes": 171405,
+   "bytes": 180412,
    "path": "channels/scifi.json",
-   "sha256": "2685aad9e4aeb6bed2566f45d3a85e285091365b262df99b848b7833a3f57efa"
+   "sha256": "47dd81b730f1161e46aa6dec2bdae93e815556fe99442ffa3eb5f5465549ff88"
   },
   "sport": {
-   "bytes": 58623,
+   "bytes": 59256,
    "path": "channels/sport.json",
-   "sha256": "5af05041da5fbc47dec02d8c71ac456d57b8d7cc60581b5225699e43cf0e8987"
+   "sha256": "ce410836c1a0cb134e32d4331f249ffefe4049872bf573eb3c5b9dc1dd6bd57a"
   },
   "tape": {
-   "bytes": 43857,
+   "bytes": 45281,
    "path": "channels/tape.json",
-   "sha256": "34eba5a4851c6a244d9aba9308637c6533d917962ea6ef0d4c524d78ca7cc4ad"
+   "sha256": "efb36898e03079f807b187dcc388581433b7b6017e9c4961f50531ec75baaca7"
   },
   "tgif": {
-   "bytes": 117712,
+   "bytes": 121963,
    "path": "channels/tgif.json",
-   "sha256": "79067e6aaea0aca008c56f3f5b35cf6cd80ef3ba1fa121287dbb72619ae6aa3a"
+   "sha256": "f442391224f5679804b4fe458dc0455f4cfd0b0aa4081f00beb4c903250a14c2"
   },
   "toon": {
    "bytes": 157828,
@@ -91,9 +91,9 @@
    "sha256": "b32a719455ec33b6643eb0b316230dc3de2bc48dfd95571e7c519d256bd9f863"
   },
   "vh1": {
-   "bytes": 50896,
+   "bytes": 51428,
    "path": "channels/vh1.json",
-   "sha256": "6d7caec596cfa1bef2476779550a69cebf78cf4645ea713c2265445655374c6d"
+   "sha256": "5f46e18d0112bc97d9c950045300569d137f6fe2bc40c428e3f9a8ec3c6cd100"
   },
   "wthr": {
    "bytes": 28739,
@@ -101,9 +101,9 @@
    "sha256": "ac364c6e1b68885fb0912c55a8855d217440ef29b622c7cf9f948af3f6777acf"
   },
   "x-actn": {
-   "bytes": 94112,
+   "bytes": 97868,
    "path": "channels/x-actn.json",
-   "sha256": "877033a3529c3b06c20120c7a0088143c8e873527dfe0a0838366d0d8a09731c"
+   "sha256": "6893d5028a369a8c6edde4a8c4648c36a4ee6a6bb02815b3f29a870d5005ce4d"
   },
   "x-anim": {
    "bytes": 145545,
@@ -116,14 +116,14 @@
    "sha256": "7a96c3873fa4b77ac7edd2a8d1ac931327c4fa945c093a553482a2f47e7b17d7"
   },
   "x-asw": {
-   "bytes": 129727,
+   "bytes": 130111,
    "path": "channels/x-asw.json",
-   "sha256": "d771e566933a54aadef43ee139aefe139e512de7bfd5f8fd9713e2511c5e3098"
+   "sha256": "8f5af2332001ac1dc932e1b9aef2d98347f40cfc126ca5fe99619731a791869b"
   },
   "x-awrd": {
-   "bytes": 40452,
+   "bytes": 40736,
    "path": "channels/x-awrd.json",
-   "sha256": "140ecdb01cc4d269d910b22956e1e32cf0b604f7fcd421f733f1d8d4c3f52133"
+   "sha256": "77043be4ffb0c0344c8da366e588e736f0d43ffce9cfc108e83e80baf9e826d5"
   },
   "x-bclas": {
    "bytes": 62650,
@@ -742,5 +742,5 @@
   }
  },
  "schema": 1,
- "version": "a259156f74ca5a6e"
+ "version": "b1bbc13d067a13de"
 }
