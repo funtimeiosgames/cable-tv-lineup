@@ -1,0 +1,11 @@
+[Unit]
+Description=Refresh the 90s Cable TV show lists
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+# %h is your home folder. Change these two paths if you put things elsewhere.
+ExecStart=/usr/bin/python3 %h/cable-tv-lineup/update_lineup.py %h/cable-tv-lineup
+TimeoutStartSec=4h
+Nice=10

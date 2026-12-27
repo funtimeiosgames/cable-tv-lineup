@@ -1,0 +1,12 @@
+[Unit]
+Description=Refresh the 90s Cable TV show lists every night
+
+[Timer]
+# Server time. Leaves room to finish before the app's 4 AM changeover.
+OnCalendar=*-*-* 00:30
+RandomizedDelaySec=10min
+# Catch up after the server was off.
+Persistent=true
+
+[Install]
+WantedBy=timers.target
