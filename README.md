@@ -67,7 +67,7 @@ See the last run with `journalctl --user -u cable-lineup -n 50`.
 - Adding an upload reshuffles the order that show's uploads air in, so the app should only
   switch lists at 4 AM.
 
-A run searches 500 shows, so each of the 1,248 shows gets its turn about every three days.
+A run searches 500 shows, so each of the 1,275 shows gets its turn about every three days.
 Change that with `--max-searches`.
 
 ## Tests

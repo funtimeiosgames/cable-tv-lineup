@@ -365,6 +365,16 @@
    "path": "channels/x-loon.json",
    "sha256": "6fdfacc4563602ddff772fc04dd5ac997a246cc1667febc23a719b30ead5f9f7"
   },
+  "x-magic": {
+   "bytes": 19391,
+   "path": "channels/x-magic.json",
+   "sha256": "6b866794f815a5632cf799d4b93efe02e0cc81dd3edaf260cf30b6527e4c95b3"
+  },
+  "x-mall": {
+   "bytes": 8986,
+   "path": "channels/x-mall.json",
+   "sha256": "6995e83e57949241e1c9d6387569bcfb085200fb92b35748e4327a46d1a31639"
+  },
   "x-malta": {
    "bytes": 3120,
    "path": "channels/x-malta.json",
@@ -470,10 +480,20 @@
    "path": "channels/x-outd.json",
    "sha256": "cbd00344a5882ed2f95e0a4fc7c70f1b6b22abf4a241218dc2f1b8f990c4c41d"
   },
+  "x-panel": {
+   "bytes": 26669,
+   "path": "channels/x-panel.json",
+   "sha256": "4539d4f6c74bf2be8264c98d57418ffa909c1ebc1e4f05f2f43bdcff4b5e82b3"
+  },
   "x-para": {
    "bytes": 73269,
    "path": "channels/x-para.json",
    "sha256": "22d517cd247d2dc553ca5db33f51f3f7a87c6a5c7fa5216b9efd7653e6911445"
+  },
+  "x-parks": {
+   "bytes": 12521,
+   "path": "channels/x-parks.json",
+   "sha256": "3019aedbbc5797808ea2856f5ea6b88ef6c5fc01bc6a5b5efd76b5a0fc1ee860"
   },
   "x-pdx": {
    "bytes": 17172,
@@ -585,6 +605,11 @@
    "path": "channels/x-stoo.json",
    "sha256": "d6d33b7acbd8db980d386ebbd413e7576cdee299d8ab259d454d350348988596"
   },
+  "x-stunts": {
+   "bytes": 36392,
+   "path": "channels/x-stunts.json",
+   "sha256": "11ccfd1f16469548dfbc4fea7c452163d9b9dacdaf23f7490ba1bd80e4b8008c"
+  },
   "x-talk": {
    "bytes": 95934,
    "path": "channels/x-talk.json",
@@ -599,6 +624,11 @@
    "bytes": 68353,
    "path": "channels/x-teen.json",
    "sha256": "a00c032bbee63f5800621d168c91de6787d08c609cd28152b8adc20ddb778e0c"
+  },
+  "x-tmrw": {
+   "bytes": 15745,
+   "path": "channels/x-tmrw.json",
+   "sha256": "6f3297c5a5a810f4796bb113c19dda9355975c8dded5ca27e6c52bb9788f076a"
   },
   "x-tnmi": {
    "bytes": 186604,
@@ -665,6 +695,11 @@
    "path": "channels/x-wee.json",
    "sha256": "fa818e98ab9f0b9b60c8f2e68f7f09c46dfdb797de9cf4b8e77cba5c829c9235"
   },
+  "x-weird": {
+   "bytes": 11905,
+   "path": "channels/x-weird.json",
+   "sha256": "8b911c69be87edcaa82e78aab0e0b8981e3afdbd0fa3e993c1ecaa54f1d9b0c2"
+  },
   "x-west": {
    "bytes": 123552,
    "path": "channels/x-west.json",
@@ -707,5 +742,5 @@
   }
  },
  "schema": 1,
- "version": "81914c6c220c1bc9"
+ "version": "a91cf3d919779698"
 }
