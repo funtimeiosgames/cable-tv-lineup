@@ -425,6 +425,11 @@
    "path": "channels/x-myst.json",
    "sha256": "d869993c286e45b9e98fa45afbf9f5fde596de192eec5247a1794a76e3918eb9"
   },
+  "x-nana": {
+   "bytes": 33657,
+   "path": "channels/x-nana.json",
+   "sha256": "f712a96062f8131a3e6119f161968646428a59c13de462a05af4201625dd9912"
+  },
   "x-natn": {
    "bytes": 55239,
    "path": "channels/x-natn.json",
@@ -742,5 +747,5 @@
   }
  },
  "schema": 1,
- "version": "3f51ca69b15e7a87"
+ "version": "dbc1cc04a6ce7e6b"
 }
