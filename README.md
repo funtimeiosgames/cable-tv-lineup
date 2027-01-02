@@ -18,7 +18,7 @@ The nightly run isn't installed on a server yet, so Claude runs the script weekl
 | `shows.json` | `export_lineup.py` | channels, shows and searches, made from the app's `Tools/lineup.txt` |
 | `manifest.json` | nightly run | version and checksum of each channel list; the app checks this daily |
 | `channels/<id>.json` | nightly run | one channel, in the same layout as in the app's `Catalog.json` |
-| `pending.json` | nightly run | good uploads for kids channels, waiting for your approval |
+| `pending.json` | nightly run | uploads waiting for your approval: everything new on kids channels, and anything whose page has adult words |
 | `status.json` | nightly run | when the last run finished and what changed |
 
 An upload's id is the last part of its archive.org address.

@@ -55,7 +55,7 @@ class FakeArchive(http.server.BaseHTTPRequestHandler):
             if not upload or upload.get("gone"):
                 return self.reply(200, b"{}")
             return self.reply(200, json.dumps({
-                "metadata": {"collection": upload.get("collection", "tv")},
+                "metadata": {"collection": upload.get("collection", "tv"), "creator": upload.get("creator", "")},
                 "files": [{"name": "ep 1.mp4", "length": "40"},
                           {"name": "ep 1.ia.mp4", "length": upload.get("length", "0:40")},
                           {"name": "bumper.mp4", "length": "5"}, {"name": "cover.jpg"}]}).encode())
@@ -166,6 +166,13 @@ class UpdaterTest(unittest.TestCase):
         self.update(2)
         self.assertEqual(self.listed("kids"), ["toon-new"])
         self.assertEqual(json.loads((self.repo / "pending.json").read_text()), {})
+
+    def test_adult_upload_waits_for_approval_on_any_channel(self):
+        FakeArchive.uploads["chef-adult"] = {"show": "chef", "title": "Chef 69", "video": "tone", "creator": "Pink Pineapple"}
+        self.update(1)
+        self.assertEqual(self.listed("food"), ["chef-good"])
+        pending = json.loads((self.repo / "pending.json").read_text())
+        self.assertEqual([i["i"] for i in pending["food/Chef"]], ["chef-adult"])
 
     def test_blocked_upload_disappears(self):
         self.update(1)

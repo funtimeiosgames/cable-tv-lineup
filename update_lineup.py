@@ -35,6 +35,8 @@ AUDIO = {"_64kb.mp3": 1, ".mp3": 0}
 CHANNEL_FIELDS = ("id", "number", "callSign", "name", "tagline", "category", "blockSlots", "colorHex")
 IDENTIFIER = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]*$")
 
+# Titles are filtered by the search; these words in the rest of an upload's page mean it needs a person's look.
+ADULT = re.compile(r"hentai|\bporn|\bxxx\b|\berotic\b|softcore|\bnudity\b|pink pineapple", re.I)
 SILENCE_DB = -60.0       # loudest sample below this counts as silent
 FINAL = ("silent", "too short")  # reasons that waiting a day won't change
 MIN_SECONDS = 20         # same cut-off the app uses for bumpers
@@ -83,6 +85,7 @@ def write_json(path, value, compact=False):
 
 class Archive:
     def __init__(self, base, delay):
+        self.adult = set()  # uploads whose page has adult words
         self.base = base.rstrip("/")
         self.delay = delay
         self.next_request = 0.0
@@ -154,6 +157,8 @@ class Archive:
         if not meta.get("files") and not meta.get("is_dark") and (meta.get("servers_unavailable") or meta.get("error")):
             raise Transient("archive.org can't reach this upload right now")
         info = meta.get("metadata") or {}
+        if ADULT.search(" ".join(str(info.get(field, "")) for field in ("title", "subject", "creator", "description"))):
+            self.adult.add(identifier)
         collections = info.get("collection") or []
         if isinstance(collections, str):
             collections = [collections]
@@ -440,9 +445,10 @@ class Run:
         entry = {field: item[field] for field in ("i", "t", "s") if field in item}
         entry["f"] = files
         self.state["checked"][name] = today
-        if self.shows[key][0].get("review") and name not in self.approved:
+        adult = name in self.archive.adult
+        if (adult or self.shows[key][0].get("review")) and name not in self.approved:
             self.pending.setdefault(key, []).append(entry)
-            log(f"{name}: good, waiting for approval on {key}")
+            log(f"{name}: {'may be adult' if adult else 'good'}, waiting for approval on {key}")
         else:
             self.items[key].append(entry)
             log(f"{name}: added to {key}")
