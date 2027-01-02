@@ -328,6 +328,19 @@
    "t": "793 KRATTS CREATURES, NEWS & ENT. TONITE, D. LETTERMAN TUES 97 FEB 25 - 27"
   }
  ],
+ "pbs/Sesame Street": [
+  {
+   "f": [
+    [
+     "4000 - The Mark of Elefante.ia.mp4",
+     3422.0
+    ]
+   ],
+   "i": "encore-software_202612",
+   "s": "Sesame Workshop",
+   "t": "Sesame Street (2002)"
+  }
+ ],
  "pbs/The Magic School Bus": [
   {
    "f": [
@@ -3800,6 +3813,17 @@
    "i": "lt-sunset-productions",
    "s": "Sunset Productions was a subsidiary of Warner Bros. that licensed the TV distribution rights to their black &…",
    "t": "Looney Tunes and Merrie Melodies - Sunset Productions and Guild Films Shorts (1930-1943)"
+  },
+  {
+   "f": [
+    [
+     "46-Jeepers Creepers (Sunset, VHS).mp4",
+     518.7
+    ]
+   ],
+   "i": "lt-sunset-productions-redrawn-colorized-versions-vhs",
+   "s": "Soon after the WB-7A merger was complete, the studio had 78 of these black-and-white cartoons redrawn in…",
+   "t": "Looney Tunes - Sunset Productions and Guild Films - Original Redrawn Colorized Versions (1936-1943) - VHS Coll"
   }
  ],
  "x-loon/Popeye": [
@@ -3945,6 +3969,17 @@
    "i": "velma-gets-hot-the-movie-test-2",
    "s": "From Scooby Doo 2 Monsters Unleashed",
    "t": "Scooby Doo 2 Monsters Unleashed Fan All Videos"
+  },
+  {
+   "f": [
+    [
+     "Scooby Doo 2 Monsters Unleashed vhs uk.ia.mp4",
+     6112.0
+    ]
+   ],
+   "i": "scooby-doo-2-monsters-unleashed-vhs-uk_202612",
+   "s": "Movies",
+   "t": "Scooby Doo 2 Monsters Unleashed vhs uk"
   }
  ],
  "x-loon/The Flintstones": [
@@ -4373,6 +4408,17 @@
    "i": "barney-friends-s-4-e-13-lets-eat-1997-1998-wnet-broadcast",
    "s": "Here is a Barney Episode on this recording.",
    "t": "Barney & Friends S4 E13 Let's Eat (1997) 1998 (WNET Broadcast)"
+  },
+  {
+   "f": [
+    [
+     "Barney & Friends - \"Take Me Out to the Ball Game\" [Original Instrument Breakdown].mp4",
+     690.1
+    ]
+   ],
+   "i": "barney-friends-take-me-out-to-the-ball-game-original-instrument-breakdown",
+   "s": "Inspired by Visualizer Music Tracks, I made these multitracks of the Take Me Out to the Ball Game multitracks…",
+   "t": "Barney & Friends - \"Take Me Out To The Ball Game\" [Original Instrument Breakdown]"
   }
  ],
  "x-tot/Bear in the Big Blue House": [
@@ -4410,6 +4456,17 @@
    "i": "teletubbies-how-things-swim-full-episode",
    "s": "Click to subscribe: http://bit.ly/Subscrib... Watch more Teletubbies here:",
    "t": "Teletubbies How Things Swim Full Episode"
+  },
+  {
+   "f": [
+    [
+     "Teletubbies and Charlie Horse's Music Pizza PBS WNET 1998 Airing.ia.mp4",
+     3254.3
+    ]
+   ],
+   "i": "teletubbies-and-charlie-horses-music-pizza-pbs-wnet-1998-airing",
+   "s": "Here is the last portion of this VHS Recording.",
+   "t": "Teletubbies And Charlie Horse's Music Pizza PBS WNET 1998 Airing"
   }
  ],
  "x-tot/Thomas & Friends": [
@@ -4478,6 +4535,64 @@
    "i": "videoplayback_20261228_1641",
    "s": "Opening: 1. FBI/Interpol Warning Screens 2. HIT Entertainment Logo 3. Thomas & Friends Website Promo 4. Bob…",
    "t": "Opening & Closing to Thomas & Friends: Calling All Engines! 2005 VHS"
+  },
+  {
+   "f": [
+    [
+     "All Troublemakers Throw A Tantrum Over Getting Coal For Christmas - Punishment Day - Grounded.mp4",
+     2033.0
+    ],
+    [
+     "CHRISTMAS EVE! Thomas And Friends The Great Race Part 7244.mp4",
+     916.7
+    ],
+    [
+     "CHRISTMAS TIME! Thomas And Friends The Great Race Part 7246.mp4",
+     675.5
+    ],
+    [
+     "CHRISTMAS! Thomas And Friends The Great Race Part 7242.mp4",
+     816.6
+    ],
+    [
+     "CHRISTMAS! Thomas And Friends The Great Race Part 7243.mp4",
+     804.3
+    ],
+    [
+     "CHRISTMAS! Thomas And Friends The Great Race Part 7244.mp4",
+     603.9
+    ],
+    [
+     "CHRISTMAS! Thomas And Friends The Great Race Part 7245.mp4",
+     639.5
+    ],
+    [
+     "Disney Speedstorm Gameplay 5 Races With Robin Hood, Angel, Lilo, Lightning McQueen And Mater.mp4",
+     733.0
+    ],
+    [
+     "Disney Speedstorm Gameplay 5 Races.mp4",
+     713.6
+    ],
+    [
+     "Thomas & Friends Railway Stories - Really Helpful Engines  FULL SPECIAL!.mp4",
+     1831.9
+    ]
+   ],
+   "i": "thomas-friends-railway-stories-really-helpful-engines-full-special",
+   "s": "Videos",
+   "t": "Thomas & Friends Railway Stories Really Helpful Engines FULL SPECIAL!"
+  },
+  {
+   "f": [
+    [
+     "061. Thomas & Friends - Pulling Together (KCPT).ia.mp4",
+     1437.6
+    ]
+   ],
+   "i": "061.-thomas-friends-pulling-together-kcpt",
+   "s": "PBS Kids AIRINGS of TTTE From S8 to S20 Credit: Kctvfan2004, HM1994, BNSFTrains, Splendid Engine studios, And…",
+   "t": "061. Thomas & Friends Pulling Together ( KCPT)"
   }
  ]
 }
