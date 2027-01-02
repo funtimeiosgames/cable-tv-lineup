@@ -1,4 +1,17 @@
 {
+ "nick/KaBlam!": [
+  {
+   "f": [
+    [
+     "The Roast of KablamBandicoot64 Berzerk Highlight!.mp4",
+     1232.1
+    ]
+   ],
+   "i": "the-roast-of-kablam-bandicoot-64-berzerk-highlight",
+   "s": "Highlight",
+   "t": "The Roast Of Kablam Bandicoot 64 Berzerk Highlight!"
+  }
+ ],
  "nick/Rugrats": [
   {
    "f": [
@@ -10,6 +23,19 @@
    "i": "dvd-and-vhs-openings-with-aang-and-friends-rugrats-christmas-2002-vhs",
    "s": "No copyright this! Enjoy!",
    "t": "DVD And VHS Openings With Aang And Friends Rugrats Christmas (2002 VHS)"
+  }
+ ],
+ "nickjr/Allegra's Window": [
+  {
+   "f": [
+    [
+     "Mr. Cook's Christmas [1996].ia.mp4",
+     1830.0
+    ]
+   ],
+   "i": "allegras-window-christmas-vhs",
+   "s": "1996 release from Paramount Home Video.",
+   "t": "Allegra's Window: \"Mr. Cook's Christmas\" — 1996 VHS"
   }
  ],
  "nickjr/Blue's Clues": [
@@ -25,6 +51,67 @@
    "t": "Blue's Clues & David Season 2 Episode 10 Nurture With Blue"
   }
  ],
+ "nickjr/Little Bear": [
+  {
+   "f": [
+    [
+     "Maurice Sendak's Little Bear - S4E01 - Pillow Hill + Diva Hen + Father Bear's Little Helper.ia.mp4",
+     1442.2
+    ],
+    [
+     "Maurice Sendak's Little Bear - S4E02 - I'll Be You, You'll Be Me + Frog in My Throat + The Puddle Jumper.ia.mp4",
+     1443.8
+    ],
+    [
+     "Maurice Sendak's Little Bear - S4E03 - Family Bath Time + Winter Wonderland + Mitzi's Mess.ia.mp4",
+     1443.7
+    ],
+    [
+     "Maurice Sendak's Little Bear - S4E04 - Moonlight Serenade + Caterpillars + Goblin Night.ia.mp4",
+     1443.9
+    ],
+    [
+     "Maurice Sendak's Little Bear - S4E05 - Sleep Over + Sand Castle + Happy Anniversary.ia.mp4",
+     1444.0
+    ],
+    [
+     "Maurice Sendak's Little Bear - S4E06 - The April Fool + Balloonheads + Mother Bear's Button.ia.mp4",
+     1443.1
+    ],
+    [
+     "Maurice Sendak's Little Bear - S4E07 - Little Bear and the Ice Boat + Baby Deer + Invisible Little Bear.ia.mp4",
+     1443.5
+    ],
+    [
+     "Maurice Sendak's Little Bear - S4E08 - Valentine's Day + Thinking of Mother Bear + I Spy.ia.mp4",
+     1442.7
+    ],
+    [
+     "Maurice Sendak's Little Bear - S4E09 - Blue Feather + Thunder Monster + Duck Soup.ia.mp4",
+     1443.1
+    ],
+    [
+     "Maurice Sendak's Little Bear - S4E10 -  Little White Shunk + Mother's Day + Little Footprints.ia.mp4",
+     1443.7
+    ],
+    [
+     "Maurice Sendak's Little Bear - S4E11 - Rainy Day Friends + Little Goblin Bear + Picnic On The Moon.mp4",
+     1440.2
+    ],
+    [
+     "Maurice Sendak's Little Bear - S4E12 - Little Bear and the Sea Monster + Hat Parade + Finding Fisherman Bear.ia.mp4",
+     1443.4
+    ],
+    [
+     "Maurice Sendak's Little Bear - S4E13 + The Painting + The Kiss + The Wedding.mp4",
+     1440.3
+    ]
+   ],
+   "i": "400x-400bb-1",
+   "s": "Join Little Bear and his friends for some amazing adventures! Written from a child's point of view, the…",
+   "t": "Little Bear Vol 4"
+  }
+ ],
  "nickjr/Nick Jr. Tapes": [
   {
    "f": [
@@ -36,6 +123,19 @@
    "i": "nick-jr-march-23-2010-full-recording",
    "s": "Wow Wow Wubbzy A Clean Sweep/Mr Cool/What A Card/Too Many Wubbzy’s",
    "t": "Nick jr March 23 2010 Full Recording"
+  }
+ ],
+ "pbs/Arthur": [
+  {
+   "f": [
+    [
+     "Sesame Street and Arthur. PBS WNET 1998 Airing mov.ia.mp4",
+     5440.3
+    ]
+   ],
+   "i": "sesame-street-and-arthur.-pbs-wnet-1998-airing-mov",
+   "s": "Here are some episodes of Sesame Street and Arthur Episode 3427, Francine Redecorates and Arthur the Loser",
+   "t": "Sesame Street And Arthur PBS WNET 1998 Airing"
   }
  ],
  "pbs/The Magic School Bus": [
@@ -60,6 +160,32 @@
    "i": "spring-is-here-goes-to-seed-plant-life-cycle-lesson-the-magic-school-bus-lesson-2_202612",
    "s": "Spring is here and the class' garden is going to be featured on the cover of PLANT IT! magazine. But Phoebe's…",
    "t": "Spring Is Here! Goes To Seed Plant Life Cycle Lesson The Magic School Bus Lesson 2"
+  }
+ ],
+ "pbs/Wishbone": [
+  {
+   "f": [
+    [
+     "Wishbone PBS THIRTEEN 1998 Airing.ia.mp4",
+     1775.1
+    ]
+   ],
+   "i": "wishbone-pbs-thirteen-1998-airing",
+   "s": "Here comes another beloved PBS show from the same recording.",
+   "t": "Wishbone PBS WNET 1998 Airing"
+  }
+ ],
+ "sat/Animaniacs": [
+  {
+   "f": [
+    [
+     "Animaniacs.ia.mp4",
+     2347.0
+    ]
+   ],
+   "i": "animaniacs_202612",
+   "s": "Animaniacs",
+   "t": "Animaniacs"
   }
  ],
  "sat/Ninja Turtles": [

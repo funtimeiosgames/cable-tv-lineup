@@ -1,19 +1,19 @@
 {
  "channels": {
   "access": {
-   "bytes": 15951,
+   "bytes": 16232,
    "path": "channels/access.json",
-   "sha256": "4d3f0d28f5d7af2f3a48cbe5be29417d873ae10788c03b55dc73b9c35d21bbe6"
+   "sha256": "794afaf68d38add4aa8c9c12d7f14eb4102818651671d5b9753fd87aff128087"
   },
   "ads": {
-   "bytes": 87807,
+   "bytes": 88289,
    "path": "channels/ads.json",
-   "sha256": "0717409bd0162e28ab0917cbb846eb891d1af8f4535fa763ba1c6bc1dd8f4629"
+   "sha256": "59b9847888f5f7a2c56daefb1ddef3bbf022a6627cac0de9dcdac2d9ded6bcf0"
   },
   "comedy": {
-   "bytes": 138688,
+   "bytes": 139853,
    "path": "channels/comedy.json",
-   "sha256": "69ea2d4f5512aebc54c3915876636cac608bdbc152c69f24864e2b068b805797"
+   "sha256": "3794f54c0305b655f9e6ed86027b9dd7bd17be39ec3962dd31e9e288946321dd"
   },
   "food": {
    "bytes": 83929,
@@ -21,24 +21,24 @@
    "sha256": "43d59168bc7873592a1c610e158dcf2c200bc230859240246a0d676b1411bffa"
   },
   "game": {
-   "bytes": 178236,
+   "bytes": 178971,
    "path": "channels/game.json",
-   "sha256": "5db6116ab0d6c351a4f4915a66a4292c86064f1f149f59a25f0355f52f09a012"
+   "sha256": "bc7aed816fd891c354b071bd553588dbd97d9f8fc68746cac3fd4dbcce17c7e2"
   },
   "info": {
-   "bytes": 40909,
+   "bytes": 41182,
    "path": "channels/info.json",
-   "sha256": "d8f3d9db8699d971dc946f1c1539f0c6fdac0b67b941669c052de40b3db0b3dc"
+   "sha256": "8741ce30425e8d56252ba2bfa494b795b7c25996fe99cbf2c1bd62d103bf4734"
   },
   "mtv": {
-   "bytes": 50939,
+   "bytes": 51188,
    "path": "channels/mtv.json",
-   "sha256": "125652f638b39f3092e0fc35ec3f6efaf0640b5d2b4a349910c54d16cb21698e"
+   "sha256": "29a4894aacc5014de61662d9371cebbfea8ef1d079dc0511c46484546db4c43d"
   },
   "natr": {
-   "bytes": 113416,
+   "bytes": 114394,
    "path": "channels/natr.json",
-   "sha256": "82f4a661dd2b42365a731bf578625520b392ce459c6b15db07d5e449f8339604"
+   "sha256": "b5884343e828add6d82ade84ef91ca5866305582f166373f4093d0b31f2151c1"
   },
   "nick": {
    "bytes": 151051,
@@ -747,5 +747,5 @@
   }
  },
  "schema": 1,
- "version": "dbc1cc04a6ce7e6b"
+ "version": "cffa5b25f8e1f1ee"
 }
