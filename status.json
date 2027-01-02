@@ -1,11 +1,11 @@
 {
  "added": 0,
  "awaitingApproval": 60,
- "checksLeft": 343,
+ "checksLeft": 497,
  "failedSearches": 0,
- "finished": "2027-01-02T06:27:00+00:00",
+ "finished": "2027-01-02T06:33:06+00:00",
  "removed": 0,
- "searchesLeft": 934,
- "stillToCheck": 343,
+ "searchesLeft": 587,
+ "stillToCheck": 497,
  "total": 14951
 }
