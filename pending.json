@@ -110,6 +110,65 @@
    "i": "400x-400bb-1",
    "s": "Join Little Bear and his friends for some amazing adventures! Written from a child's point of view, the…",
    "t": "Little Bear Vol 4"
+  },
+  {
+   "f": [
+    [
+     "Maurice Sendak's Little Bear - S3E01 - Owl's Dilemma + School for Otters + Spring Cleaning.mp4",
+     1444.0
+    ],
+    [
+     "Maurice Sendak's Little Bear - S3E02 - A Whale of a Tale + Mitzi Arrives + Granny's Old Flying Rug.mp4",
+     1444.0
+    ],
+    [
+     "Maurice Sendak's Little Bear - S3E03 - Little Bear Sings a Song + A House for Mitzi + Up a Tree.mp4",
+     1444.0
+    ],
+    [
+     "Maurice Sendak's Little Bear - S3E04 - Father Bear's Nightshirt + How to Scare Ghosts + Search for Spring.mp4",
+     1444.0
+    ],
+    [
+     "Maurice Sendak's Little Bear - S3E05 - Mitzi's Little Monster + Simon Says + Applesauce.mp4",
+     1444.0
+    ],
+    [
+     "Maurice Sendak's Little Bear - S3E06 - The Big Bear Sitter + The Top of the World + The Campfire Tale.mp4",
+     1444.0
+    ],
+    [
+     "Maurice Sendak's Little Bear - S3E07 - Out of Honey + Message in a Bottle + Little Bear's Sweet Tooth.mp4",
+     1444.2
+    ],
+    [
+     "Maurice Sendak's Little Bear - S3E08 - Where Lucy Went + Monster Pudding + Under the Covers.mp4",
+     1444.1
+    ],
+    [
+     "Maurice Sendak's Little Bear - S3E09 - Gingerbread Cookies + Marbles + The Garden War.mp4",
+     1444.1
+    ],
+    [
+     "Maurice Sendak's Little Bear - S3E10 - The Red Thread + Princess Duck + Little Bear Meets Duck.mp4",
+     1444.0
+    ],
+    [
+     "Maurice Sendak's Little Bear - S3E11 - Mother Nature + Dance Steps + Who Am I.mp4",
+     1444.1
+    ],
+    [
+     "Maurice Sendak's Little Bear - S3E12 - Emily's Birthday + The Great Race + Circus for Tutu.mp4",
+     1444.0
+    ],
+    [
+     "Maurice Sendak's Little Bear - S3E13 - Clever Cricket + Leaves + Big Bad Broom.mp4",
+     1444.1
+    ]
+   ],
+   "i": "140289ad-9bd-841baee-9e-05d-62ac-7281508e-0037ed-25872f-1d-503581ca-8f-0b-83b",
+   "s": "Join Little Bear and his friends for some amazing adventures! Written from a child's point of view, the…",
+   "t": "Little Bear Vol 3"
   }
  ],
  "nickjr/Nick Jr. Tapes": [
@@ -136,6 +195,19 @@
    "i": "sesame-street-and-arthur.-pbs-wnet-1998-airing-mov",
    "s": "Here are some episodes of Sesame Street and Arthur Episode 3427, Francine Redecorates and Arthur the Loser",
    "t": "Sesame Street And Arthur PBS WNET 1998 Airing"
+  }
+ ],
+ "pbs/Kratts' Creatures": [
+  {
+   "f": [
+    [
+     "S1E08 Snowy Day.ia.mp4",
+     1676.5
+    ]
+   ],
+   "i": "earth-creatures_202612",
+   "s": "Maryland Public Television",
+   "t": "Zoboomafoo (2002)"
   }
  ],
  "pbs/The Magic School Bus": [
@@ -188,6 +260,19 @@
    "t": "Animaniacs"
   }
  ],
+ "sat/Bobby's World": [
+  {
+   "f": [
+    [
+     "Bobby's World (Prototype).ia.mp4",
+     1065.2
+    ]
+   ],
+   "i": "bobbys-world-prototype",
+   "s": "Bobby's World ( Prototype)",
+   "t": "Bobby's World ( Prototype)"
+  }
+ ],
  "sat/Ninja Turtles": [
   {
    "f": [
@@ -221,6 +306,17 @@
    "i": "siskel-and-ebert-s-7-e-29-march-27-1993",
    "s": "March 27, 1993 episdoe",
    "t": "Siskel And Ebert S7 E29 March 27 1993 (Born Yesterday/Teenage Mutant Ninja Turtles III/Married to It/Like Wate"
+  },
+  {
+   "f": [
+    [
+     "Watch_Teenage_Mutant_Ninja_Turtles_—_Spacedom.ia.mp4",
+     6098.8
+    ]
+   ],
+   "i": "teenage-mutant-ninja-turtles-2014_202612",
+   "s": "The 2014 live-action Teenage Mutant Ninja Turtles film.",
+   "t": "Teenage Mutant Ninja Turtles (2014)"
   }
  ],
  "sat/Saturday Morning Tapes": [
@@ -379,6 +475,281 @@
    "i": "vlc-record-2026-12-19-20h-16m-01s-cartoon-network",
    "s": "Beyblade X & The Powerpuff Girls (2016) Broadcast",
    "t": "Vlc Record 2026 12 19 20h 16m 01s Cartoon Network"
+  }
+ ],
+ "toon/Courage the Cowardly Dog": [
+  {
+   "f": [
+    [
+     "What Courage the Cowardly Dog Taught Me About Child Predators.mp4",
+     1071.2
+    ]
+   ],
+   "i": "what-courage-the-cowardly-dog-taught-me-about-child-predators",
+   "s": "Title is self-explanatory. If you do feel uncomfortable with or is sensitive to descriptions and discussion…",
+   "t": "What Courage the Cowardly Dog Taught Me About Child Predators"
+  }
+ ],
+ "toon/Dexter's Laboratory": [
+  {
+   "f": [
+    [
+     "d81cced6-65b9-4be6-a397-a9d2bc64f62a.ia.mp4",
+     481.7
+    ]
+   ],
+   "i": "d81cced6-65b9-4be6-a397-a9d2bc64f62a",
+   "s": "Maternal Combat",
+   "t": "Dexter's Laboratory Season 1 Episode 3"
+  }
+ ],
+ "toon/Ed, Edd n Eddy": [
+  {
+   "f": [
+    [
+     "Ed, Edd n Eddy's Big Picture Show.ia.mp4",
+     5384.3
+    ],
+    [
+     "Ed, Edd N Eddy's Boo-Haw Haw.ia.mp4",
+     1463.4
+    ],
+    [
+     "Ed, Edd n Eddy's Hanky Panky Hullabaloo.ia.mp4",
+     1477.3
+    ],
+    [
+     "Ed, Edd n Eddy's Jingle Jingle Jangle.ia.mp4",
+     1593.1
+    ],
+    [
+     "Ed, Edd n Eddy_S01E01_S01_E01 - The Ed-Touchables _ Nagged to Ed.ia.mp4",
+     1351.3
+    ],
+    [
+     "Ed, Edd n Eddy_S01E02_S01_E02 - Pop Goes the Ed _ Over Your Ed.ia.mp4",
+     1294.0
+    ],
+    [
+     "Ed, Edd n Eddy_S01E03_S01_E03 - Sir Ed-a-Lot _ a Pinch to Grow an Ed.ia.mp4",
+     1350.7
+    ],
+    [
+     "Ed, Edd n Eddy_S01E04_S01_E04 - Read All About Ed _ Quick Shot Ed.ia.mp4",
+     1349.9
+    ],
+    [
+     "Ed, Edd n Eddy_S01E05_S01_E05 - An Ed Too Many _ Ed N' Seek.ia.mp4",
+     1351.8
+    ],
+    [
+     "Ed, Edd n Eddy_S01E06_S01_E06 - Look Into My Eds _ Tag Yer Ed.ia.mp4",
+     1357.0
+    ],
+    [
+     "Ed, Edd n Eddy_S01E07_S01_E07 - Dawn of the Eds _ Vert-Ed-Go.ia.mp4",
+     1353.2
+    ],
+    [
+     "Ed, Edd n Eddy_S01E08_S01_E08 - Who, What, Where, Ed! _ Keeping Up With the Eds.ia.mp4",
+     1356.5
+    ],
+    [
+     "Ed, Edd n Eddy_S01E09_S01_E09 - Fool on the Ed _ A Boy and His Ed.ia.mp4",
+     1356.3
+    ],
+    [
+     "Ed, Edd n Eddy_S01E10_S01_E10 -  Its Way Ed _ Laugh Ed Laugh.ia.mp4",
+     1354.7
+    ],
+    [
+     "Ed, Edd n Eddy_S01E11_S01_E11 - Eds-Aggerate _ Oath to an Ed.ia.mp4",
+     1349.2
+    ],
+    [
+     "Ed, Edd n Eddy_S01E12_S01_E12 - A Glass of Warm Ed _ Flea Bitten Ed.ia.mp4",
+     1358.2
+    ],
+    [
+     "Ed, Edd n Eddy_S01E13_S01_E13 - Button Yer Ed _ Avast Ye Eds.ia.mp4",
+     1351.0
+    ],
+    [
+     "Ed, Edd n Eddy_S02E01_S02_E01 - Know It All Ed _ Dear Ed.ia.mp4",
+     1358.7
+    ],
+    [
+     "Ed, Edd n Eddy_S02E02_S02_E02 - Knock, Knock, Who's Ed_ _ One Plus One Equals Ed.ia.mp4",
+     1359.4
+    ],
+    [
+     "Ed, Edd n Eddy_S02E03_S02_E03 - Eeny, Meeny, Miney, Ed _ Ready, Set___Ed!.ia.mp4",
+     1361.4
+    ],
+    [
+     "Ed, Edd n Eddy_S02E04_S02_E04 - Hands Across Ed _ Floss Your Ed.ia.mp4",
+     1353.1
+    ],
+    [
+     "Ed, Edd n Eddy_S02E05_S02_E05 - In Like Ed _ Who Let the Ed In_.ia.mp4",
+     1358.1
+    ],
+    [
+     "Ed, Edd n Eddy_S02E06_S02_E06 - Homecooked Eds _ Rambling Ed.ia.mp4",
+     1361.4
+    ],
+    [
+     "Ed, Edd n Eddy_S02E07_S02_E07 - To Sir With Ed _ Key to My Ed.ia.mp4",
+     1361.7
+    ],
+    [
+     "Ed, Edd n Eddy_S02E08_S02_E08 - Urban Ed _ Stop, Look, Ed.ia.mp4",
+     1362.9
+    ],
+    [
+     "Ed, Edd n Eddy_S02E09_S02_E09 - Honor Thy Ed _ Scrambled Ed.ia.mp4",
+     1364.0
+    ],
+    [
+     "Ed, Edd n Eddy_S02E10_S02_E10 - Rent-a-Ed _ Shoo Ed.ia.mp4",
+     1365.5
+    ],
+    [
+     "Ed, Edd n Eddy_S02E11_S02_E11 - Ed in a Half Shell _ Mirror, Mirror, on the Ed.ia.mp4",
+     1372.6
+    ],
+    [
+     "Ed, Edd n Eddy_S02E12_S02_E12 - Hot Buttered Eds _ High Heeled Ed.ia.mp4",
+     1361.6
+    ],
+    [
+     "Ed, Edd n Eddy_S02E13_S02_E13 - Fa-La-La-La-Ed _ Cry Ed.ia.mp4",
+     1369.6
+    ],
+    [
+     "Ed, Edd n Eddy_S03E01_S03_E01 - Wish You Were Ed _ Momma's Little Ed.ia.mp4",
+     1365.9
+    ],
+    [
+     "Ed, Edd n Eddy_S03E02_S03_E02 - Once Upon an Ed _ for Your Ed Only.ia.mp4",
+     1369.7
+    ],
+    [
+     "Ed, Edd n Eddy_S03E03_S03_E03 - It Came From Outer Ed _ 3 Squares and an Ed.ia.mp4",
+     1369.1
+    ],
+    [
+     "Ed, Edd n Eddy_S03E04_S03_E04 - Dueling Eds _ Dim Lit Ed.ia.mp4",
+     1371.8
+    ],
+    [
+     "Ed, Edd n Eddy_S03E05_S03_E05 - Will Work for Ed _ Ed, Ed and Away.ia.mp4",
+     1360.5
+    ],
+    [
+     "Ed, Edd n Eddy_S03E06_S03_E06 - X Marks the Ed _ From Here to Ed.ia.mp4",
+     1364.7
+    ],
+    [
+     "Ed, Edd n Eddy_S03E07_S03_E07 - Boys Will Be Eds _ Ed or Tails.ia.mp4",
+     1373.8
+    ],
+    [
+     "Ed, Edd n Eddy_S03E08_S03_E08 - Gimme Gimme Never Ed _ My Fair Ed.ia.mp4",
+     1364.4
+    ],
+    [
+     "Ed, Edd n Eddy_S03E09_S03_E09 - Rock-a-Bye Ed _ O-Ed Eleven.ia.mp4",
+     1368.6
+    ],
+    [
+     "Ed, Edd n Eddy_S03E10_S03_E10 - The Luck of the Ed _ Ed___Pass It On___.ia.mp4",
+     1374.3
+    ],
+    [
+     "Ed, Edd n Eddy_S03E11_S03_E11 - Brother, Can You Spare an Ed _ The Day the Ed Stood Still.ia.mp4",
+     1369.8
+    ],
+    [
+     "Ed, Edd n Eddy_S03E12_S03_E12 - If It Smells Like an Ed.ia.mp4",
+     1351.2
+    ],
+    [
+     "Ed, Edd n Eddy_S03E13_S03_E13 - Don't Rain on My Ed _ Once Bitten, Twice Ed.ia.mp4",
+     1363.2
+    ],
+    [
+     "Ed, Edd n Eddy_S04E01_S04_E01 - An Ed in the Bush _ See No Ed.ia.mp4",
+     1359.5
+    ],
+    [
+     "Ed, Edd n Eddy_S04E02_S04_E02 - Is There an Ed in the House _ An Ed Is Born.ia.mp4",
+     1373.5
+    ],
+    [
+     "Ed, Edd n Eddy_S04E03_S04_E03 - One Size Fits Ed _ Pain in the Ed.ia.mp4",
+     1368.8
+    ],
+    [
+     "Ed, Edd n Eddy_S04E04_S04_E04 - Ed Overboard _ One of Those Eds.ia.mp4",
+     1366.5
+    ],
+    [
+     "Ed, Edd n Eddy_S04E05_S04_E05 - They Call Him Mr_ Ed _ for the Ed, by the Ed.ia.mp4",
+     1365.5
+    ],
+    [
+     "Ed, Edd n Eddy_S04E06_S04_E06 - Little Ed Blue _ a Twist of Ed.ia.mp4",
+     1360.5
+    ],
+    [
+     "Ed, Edd n Eddy_S04E07_S04_E07 - Your Ed Here _ the Good Ol' Ed.ia.mp4",
+     1369.8
+    ],
+    [
+     "Ed, Edd n Eddy_S04E08_S04_E08 - Thick as an Ed _ Sorry, Wrong Ed.ia.mp4",
+     1365.4
+    ],
+    [
+     "Ed, Edd n Eddy_S04E09_S04_E09 - Robbin' Ed _ A Case of Ed.ia.mp4",
+     1362.3
+    ],
+    [
+     "Ed, Edd n Eddy_S04E10_S04_E10 - Run for Your Ed _ Hand Me Down Ed.ia.mp4",
+     1339.7
+    ],
+    [
+     "Ed, Edd n Eddy_S04E11_S04_E11 - Stiff Upper Ed _ Heres Mud in Your Ed.ia.mp4",
+     1363.8
+    ],
+    [
+     "Ed, Edd n Eddy_S04E12_S04_E12 - Stuck in Ed _ Postcards From the Ed.ia.mp4",
+     1367.0
+    ],
+    [
+     "Ed, Edd n Eddy_S04E13_S04_E13 - Take This Ed and Shove It.ia.mp4",
+     1363.8
+    ],
+    [
+     "Ed, Edd n Eddy_S05E01_S05_E01 - Mission Ed Possible _ Every Which Way but Ed.ia.mp4",
+     1372.5
+    ],
+    [
+     "Ed, Edd n Eddy_S05E02_S05_E02 - Boom Boom Out Goes the Ed _ Cleanliness Is Next to Edness.ia.mp4",
+     1375.7
+    ],
+    [
+     "Ed, Edd n Eddy_S05E03_S05_E03 - Out With the Old___ in With the Ed.ia.mp4",
+     1355.3
+    ],
+    [
+     "Ed, Edd n Eddy_S05E04_S05_E04 - I Am Curious Ed_No Speak Da Ed.ia.mp4",
+     1364.1
+    ]
+   ],
+   "i": "ed-edd-n-eddy-full-series-tubi-rip",
+   "s": "The full series of Ed, Edd n Eddy ripped from Tubi.",
+   "t": "Ed, Edd n Eddy - Full Series - Tubi Rip"
   }
  ],
  "x-anim/Dragon Ball Z": [
@@ -803,6 +1174,57 @@
    "i": "p-3-23-34-34-reaction-02.00.00.000-06.50.18.249",
    "s": "Downloaded from bilibili, included auto generated chinese and english captions For archival purposes only",
    "t": "美少女战士 最后的星光 (Sailor Moon Sailor Stars) Full Mandarin Dub"
+  },
+  {
+   "f": [
+    [
+     "P1 1-13 _ 台配国语【美少女战士 第四部 SuperS】39话全 高清修复 蓝光超清杜比视界reaction.ia.mp4",
+     18649.2,
+     "P1 1-13 _ 台配国语【美少女战士 第四部 SuperS】39话全 高清修复 蓝光超清杜比视界reaction.en.srt"
+    ],
+    [
+     "P2 14-26 _ 台配国语【美少女战士 第四部 SuperS】39话全 高清修复 蓝光超清杜比视界reaction.ia.mp4",
+     18649.2,
+     "P2 14-26 _ 台配国语【美少女战士 第四部 SuperS】39话全 高清修复 蓝光超清杜比视界reaction.en.srt"
+    ],
+    [
+     "P3 27-39 _ 台配国语【美少女战士 第四部 SuperS】39话全 高清修复 蓝光超清杜比视界reaction-02.00.00.000-07.10.48.922.ia.mp4",
+     18649.2,
+     "P3 27-39 _ 台配国语【美少女战士 第四部 SuperS】39话全 高清修复 蓝光超清杜比视界reaction-02.00.00.000-07.10.48.922.en.srt"
+    ]
+   ],
+   "i": "p-1-1-13-super-s-39-reaction",
+   "s": "Downloaded from bilibili, included auto generated chinese and english captions For Archival Purpose Only",
+   "t": "美少女战士 第四季 (Sailor Moon SuperS) Full Mandarin Dub"
+  }
+ ],
+ "x-anim/Tenchi Muyo": [
+  {
+   "f": [
+    [
+     "Tenchi Muyo! - La Vigilia Dell' Estate (1997).mp4",
+     3521.2
+    ],
+    [
+     "Tenchi Muyo! In Love (1996).mp4",
+     5536.9
+    ],
+    [
+     "Tenchi Muyo! Ryo-Ohki Ep. 01-06.mp4",
+     10637.5
+    ],
+    [
+     "Tenchi Muyo! Ryo-Ohki Ep. 07-11.mp4",
+     9049.6
+    ],
+    [
+     "Tenchi Muyo! Ryo-Ohki Ep. 12-14.mp4",
+     6273.3
+    ]
+   ],
+   "i": "chi-ha-bisogno-di-tenchi-oav-movies",
+   "s": "Ho avviato un progetto per archiviare tutti i diversi doppiaggi realizzati per la serie Tenchi. Seguite…",
+   "t": "Chi Ha Bisogno Di Tenchi? (Tenchi Muyo!) OAV & Movies"
   }
  ],
  "x-dsny/Rescue Rangers": [
